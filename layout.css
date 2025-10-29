@@ -1,0 +1,38 @@
+/* Layout Principal */
+body {
+  font-family: var(--font-family);
+  background-color: var(--color-neutral-200);
+  color: var(--color-neutral-900);
+  margin: 0;
+}
+
+header, footer {
+  background-color: var(--color-primary);
+  color: var(--color-neutral-100);
+  padding: var(--space-3);
+  text-align: center;
+}
+
+main {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--space-3);
+  padding: var(--space-4);
+}
+
+/* Responsividade (5 breakpoints) */
+@media (max-width: 1200px) {
+  main { grid-template-columns: repeat(8, 1fr); }
+}
+@media (max-width: 992px) {
+  main { grid-template-columns: repeat(6, 1fr); }
+}
+@media (max-width: 768px) {
+  main { grid-template-columns: repeat(4, 1fr); }
+}
+@media (max-width: 576px) {
+  main { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 400px) {
+  main { grid-template-columns: 1fr; }
+}

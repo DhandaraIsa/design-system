@@ -1,0 +1,42 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--color-primary);
+  padding: var(--space-2);
+}
+
+.nav-links {
+  display: flex;
+  gap: var(--space-3);
+}
+
+.nav-links a {
+  color: var(--color-neutral-100);
+  text-decoration: none;
+  font-size: var(--font-md);
+}
+
+.nav-links a:hover {
+  color: var(--color-secondary);
+}
+
+/* Menu hambúrguer (mobile) */
+.menu-btn {
+  display: none;
+  font-size: var(--font-xl);
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+  }
+  .nav-links.active {
+    display: flex;
+  }
+  .menu-btn {
+    display: block;
+  }
+}
